@@ -1,0 +1,31 @@
+# Gradle caches and generated output
+.gradle/
+.gradle-bootstrap/
+build/
+
+# IDEs
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.eclipse/
+.vscode/
+
+# Local Minecraft development
+run/
+logs/
+crash-reports/
+
+# Java and temporary files
+*.class
+*.log
+*.tmp
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
