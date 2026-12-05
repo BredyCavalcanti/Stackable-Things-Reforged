@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "br.kaister.stackabletotems.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "stackabletotems.refmap.json",
+  "mixins": [
+    "ItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

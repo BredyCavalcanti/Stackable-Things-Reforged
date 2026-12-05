@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "br/kaister/stackabletotems/mixin/ItemMixin": {
+      "getMaxStackSize": "Lnet/minecraft/world/item/Item;m_41459_()I"
+    }
+  },
+  "data": {
+    "searge": {
+      "br/kaister/stackabletotems/mixin/ItemMixin": {
+        "getMaxStackSize": "Lnet/minecraft/world/item/Item;m_41459_()I"
+      }
+    }
+  }
+}
