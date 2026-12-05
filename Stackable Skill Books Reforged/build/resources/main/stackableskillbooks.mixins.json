@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "br.kaister.stackableskillbooks.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "stackableskillbooks.refmap.json",
+  "mixins": [
+    "ItemMixin",
+    "InventoryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

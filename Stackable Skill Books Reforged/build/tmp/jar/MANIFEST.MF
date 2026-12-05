@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: Stackable Skill Books
+Specification-Vendor: Kaister
+Specification-Version: 1
+Implementation-Title: Stackable-Skill-Books
+Implementation-Version: 1.0.0
+Implementation-Vendor: Kaister
+MixinConfigs: stackableskillbooks.mixins.json
+

@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Kaister Mod License (KML) v1.0"
+
+[[mods]]
+modId="stackableskillbooks"
+version="1.0.0"
+displayName="Stackable Skill Books Reforged"
+logoFile="StackableSkillBooksReforged_icon.png"
+authors="Kaister"
+description='''
+Makes Epic Fight Skill Books stack up to 64 when their item data matches.
+'''
+
+[[dependencies.stackableskillbooks]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.stackableskillbooks]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.stackableskillbooks]]
+modId="epicfight"
+mandatory=true
+versionRange="[20.14.17,)"
+ordering="AFTER"
+side="BOTH"
