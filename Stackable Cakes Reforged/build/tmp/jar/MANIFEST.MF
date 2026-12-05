@@ -1,9 +1,0 @@
-Manifest-Version: 1.0
-Specification-Title: stackablecakesreforged
-Specification-Vendor: Kaister
-Specification-Version: 1
-Implementation-Title: Stackable-Cakes-Reforged
-Implementation-Version: 1.0.0
-Implementation-Vendor: Kaister
-MixinConfigs: stackablecakesreforged.mixins.json
-
